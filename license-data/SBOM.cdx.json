@@ -1,0 +1,2239 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "Ax Plus",
+      "version": "Public 1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "animation-core-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.animation",
+      "hashes": [
+        {
+          "content": "710eeb91fd8552e10b67ecae12b1dc31ab317eb6e5bceb04d4c21e3f34252407",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "animation-core-desktop-1.8.2-89882254a9c39d5b61e9ebfe58237d8.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "animation-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.animation",
+      "hashes": [
+        {
+          "content": "80af3d6bf305f0b6c0cfbe8175ae7ec46bf7b3027a9bac1616e05b0e21422432",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "animation-desktop-1.8.2-aa361a5749a780284bf03455dbd58ba2.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "annotation-jvm-1.9.1",
+      "version": "1.9.1",
+      "group": "androidx.annotation",
+      "hashes": [
+        {
+          "content": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "annotation-jvm-1.9.1-1d6a04b3b9847638d0529df8ef76a.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "annotations-23.0.0",
+      "version": "23.0.0",
+      "group": "org.jetbrains",
+      "hashes": [
+        {
+          "content": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "annotations-23.0.0-8484cd17d040d837983323f760b2c660.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "atomicfu-jvm-0.23.2",
+      "version": "0.23.2",
+      "group": "org.jetbrains.kotlinx",
+      "hashes": [
+        {
+          "content": "101ff43ff563fca167af5ade98c3b69bf569010eab745013b84d8955034d3b3c",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "atomicfu-jvm-0.23.2-5e4f88ed1c37222d791f5dcadf481498.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "collection-jvm-1.5.0",
+      "version": "1.5.0",
+      "group": "androidx.collection",
+      "hashes": [
+        {
+          "content": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "collection-jvm-1.5.0-4421442c114a4f8c8fe587cf2d668237.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "core-common-2.2.0",
+      "version": "2.2.0",
+      "group": "androidx.arch.core",
+      "hashes": [
+        {
+          "content": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "core-common-2.2.0-2212d240dfe1e8a7598ee117ccc316d.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "desktop-1.0.0",
+      "version": "Public 1.0.0",
+      "group": "ax.plus",
+      "hashes": [
+        {
+          "content": "7015f33d58dfc2af89e50c90392907a8fd125769a3b848a2f63a7b5f86bc6200",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher source and rights review required"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "desktop-1.0.0-73c3942dc812383912fee91402973dd.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "desktop-jvm-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.desktop",
+      "hashes": [
+        {
+          "content": "93cd32edc75d2f7d905fdc7cfd8d448b9a4bbb1884ed1832f886dc9e03f53482",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "desktop-jvm-1.8.2-d950f0d452fcdcba52d4c7bef9b82f3.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "foundation-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.foundation",
+      "hashes": [
+        {
+          "content": "0715dc7efb3ea6d5174a849214a8212aaac4989c3e31be83da82d32712a54f9e",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "foundation-desktop-1.8.2-6c851aecc8be62e46223f53275c0cd.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "foundation-layout-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.foundation",
+      "hashes": [
+        {
+          "content": "979636876cabd6bbcd7fbb76f0311e80b1b319b420e057e468722180e9ca0079",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "foundation-layout-desktop-1.8.2-b6837befc59d01e2a6a72e91a9cc2.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "javafx-base-21.0.5",
+      "version": "21.0.5",
+      "group": "org.openjfx",
+      "hashes": [
+        {
+          "content": "184dfc4542305fc57b06454807f36d6b71ac53018a69589de7fdc77410989025",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "javafx-base-21.0.5-79657c96d2bfa642d7a39e6ded554f.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "javafx-base-21.0.5-win",
+      "version": "21.0.5",
+      "group": "org.openjfx",
+      "hashes": [
+        {
+          "content": "4e9de66524a39fa59ee2cd4952270900bc9fe495b28477435efa08144de1d206",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "javafx-base-21.0.5-win-6daf85826f7aafa24777e68879b81.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "javafx-graphics-21.0.5",
+      "version": "21.0.5",
+      "group": "org.openjfx",
+      "hashes": [
+        {
+          "content": "0a33d1d46d215215704882400c4a0efd5cc6b47d58848adcb048c6c818c01027",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "javafx-graphics-21.0.5-98c51a3f1b699f4796732c8465313bb5.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "javafx-graphics-21.0.5-win",
+      "version": "21.0.5",
+      "group": "org.openjfx",
+      "hashes": [
+        {
+          "content": "0c5ce5a4f27be1d0c898c29fae86356f5ccf78401cc6bd243fc146f4a61dff74",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "javafx-graphics-21.0.5-win-6c474c67eb6624d615d4ea277fe6547.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "javafx-media-21.0.5-win",
+      "version": "21.0.5",
+      "group": "org.openjfx",
+      "hashes": [
+        {
+          "content": "80009894a5ed610fa3a3a7e45dc177a9e0c32803c6fef3bbd2697722c008ec66",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "javafx-media-21.0.5-win-47609030c0a594b6efe284516aa16f1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jna-5.14.0",
+      "version": "5.14.0",
+      "group": "net.java.dev.jna",
+      "hashes": [
+        {
+          "content": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later https://www.gnu.org/licenses/old-licenses/lgpl-2.1, Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "jna-5.14.0-8b3cc65292435ad9f801e6d9b2a3497.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jna-platform-5.14.0",
+      "version": "5.14.0",
+      "group": "net.java.dev.jna",
+      "hashes": [
+        {
+          "content": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later https://www.gnu.org/licenses/old-licenses/lgpl-2.1, Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "jna-platform-5.14.0-3bc3f09a698e6ad250dd93f64fbb8a7.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "json-20260814",
+      "version": "20260814",
+      "group": "org.json",
+      "hashes": [
+        {
+          "content": "7dd2de1533e766e2b6c07d8194da85145ad313a167a4760050f5c9b6839604fe",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain https://github.com/stleary/JSON-java/blob/master/LICENSE"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "json-20260814-5d507e40a3a4b3d291de773a8dd12821.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlin-stdlib-2.1.21",
+      "version": "2.1.21",
+      "group": "org.jetbrains.kotlin",
+      "hashes": [
+        {
+          "content": "263bdc679e1f62012db7b091796279b6d71cf36f4797a98ff1ace05835f201c8",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlin-stdlib-2.1.21-1269975f32698511a6062a4db34d0.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlin-stdlib-jdk7-2.1.21",
+      "version": "2.1.21",
+      "group": "org.jetbrains.kotlin",
+      "hashes": [
+        {
+          "content": "966846172e1052cb5b34d7b34647a64799b33f6da816509f7825c56f55895234",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlin-stdlib-jdk7-2.1.21-4b5377b637f6ef7f833899a93b9862c.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlin-stdlib-jdk8-2.1.21",
+      "version": "2.1.21",
+      "group": "org.jetbrains.kotlin",
+      "hashes": [
+        {
+          "content": "87b4f956de27401446227e474ac7a31acff0d0a8087160c54288c1e6f46a67e6",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlin-stdlib-jdk8-2.1.21-affbe0196f13ecc7ad85e8d3feb4d96.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlinx-coroutines-core-jvm-1.10.2",
+      "version": "1.10.2",
+      "group": "org.jetbrains.kotlinx",
+      "hashes": [
+        {
+          "content": "5ca175b38df331fd64155b35cd8cae1251fa9ee369709b36d42e0a288ccce3fd",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlinx-coroutines-core-jvm-1.10.2-16bb58d0777fca3b2efde66862478c.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlinx-coroutines-swing-1.10.2",
+      "version": "1.10.2",
+      "group": "org.jetbrains.kotlinx",
+      "hashes": [
+        {
+          "content": "02bdb85f20ec08004429abf6887e8d0e40f3ab637d7462f817f0f8abbe7d1eb5",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlinx-coroutines-swing-1.10.2-b9cd9ab0c3f429acd698981c43dd6a2f.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kotlinx-datetime-jvm-0.6.0",
+      "version": "0.6.0",
+      "group": "org.jetbrains.kotlinx",
+      "hashes": [
+        {
+          "content": "517a71e2ef300af8b375c5d6ed49941c7297c8deece6bdb2bb1a28a7f4bc4b58",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "kotlinx-datetime-jvm-0.6.0-d083c24780d072bb42f9867184758f13.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lifecycle-common-jvm-2.8.5",
+      "version": "2.8.5",
+      "group": "androidx.lifecycle",
+      "hashes": [
+        {
+          "content": "61c873a7327c946ec033c310bb98f3f92eeabcede0e1a5200ab8a1896483c7bf",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "lifecycle-common-jvm-2.8.5-8c81b745cb7664b0f78619d2e523d018.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lifecycle-runtime-compose-desktop-2.8.4",
+      "version": "2.8.4",
+      "group": "org.jetbrains.androidx.lifecycle",
+      "hashes": [
+        {
+          "content": "c1e51a246e69e237e87d289be08bebd8d406ffe9ff60a125e8f2072db6119966",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "lifecycle-runtime-compose-desktop-2.8.4-7aa4c61a74a64c3df8de58b46c853dc8.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lifecycle-runtime-desktop-2.8.5",
+      "version": "2.8.5",
+      "group": "androidx.lifecycle",
+      "hashes": [
+        {
+          "content": "10bfe53bb2752f967751a5102cdb785eeea54e1d4df6bde88fb0f50b0a49156c",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "lifecycle-runtime-desktop-2.8.5-7fc568586d392d3d5dbda79492e18d.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lifecycle-viewmodel-desktop-2.8.5",
+      "version": "2.8.5",
+      "group": "androidx.lifecycle",
+      "hashes": [
+        {
+          "content": "21ec0e77dc02ed0d6bfe6f3cba7f43e25400446d89ded8568ee165437e0c1922",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "lifecycle-viewmodel-desktop-2.8.5-34f77ff425af3216d357e6cbf3b7d12b.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "material-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.material",
+      "hashes": [
+        {
+          "content": "d5be76c9bb18a0d132e1a07ff2d1f5eab663a3a1945d3687c6e9e050f791eda1",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "material-desktop-1.8.2-4076e5a985a1bb9eed554aeb3673999d.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "material-ripple-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.material",
+      "hashes": [
+        {
+          "content": "8d49477de3571a3066abc48cfe8a1b1289bfe667c4224d10c695e07b5b2f9875",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "material-ripple-desktop-1.8.2-23ca70e318c881df5c6b3ca2bb3a9b.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "material3-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.material3",
+      "hashes": [
+        {
+          "content": "3e0168b5af7bacdbacc41e9d36ff4f6d39a8b989fd63b68e3b305fb6a4d2ab58",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "material3-desktop-1.8.2-ee79c49b2d413a9e8207649462e803e.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "runtime-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.runtime",
+      "hashes": [
+        {
+          "content": "97fde7440d73405335528f53acd4a0dc60eecfdbb21e67dbc166d5fbcbc2e3f6",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "runtime-desktop-1.8.2-413c79fcc890b25dcb3052fb3c60afce.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "runtime-saveable-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.runtime",
+      "hashes": [
+        {
+          "content": "ab2236f7b612a176fe3209c3d97fbaeb3831112c0f41ddc659fcb77762faee18",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "runtime-saveable-desktop-1.8.2-a3b0eba0562dbf4e8bb4b8591bec3e.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "skiko-awt-0.9.4.2",
+      "version": "0.9.4.2",
+      "group": "org.jetbrains.skiko",
+      "hashes": [
+        {
+          "content": "7d0c61ad7429d2f9c16da18cb408b93c83a23bd884e7b25d20225c123b14590b",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "skiko-awt-0.9.4.2-f846915f6ba387b4938049495a3cc3.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "skiko-awt-runtime-windows-x64-0.9.4.2",
+      "version": "0.9.4.2",
+      "group": "org.jetbrains.skiko",
+      "hashes": [
+        {
+          "content": "687abb0aa7656fb9386da25fb4b77b0e3f26d4ed95ba315f98e7230c3aac4689",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "skiko-awt-runtime-windows-x64-0.9.4.2-a56272ad5342db5ba1c6bbc8fd7b096.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-backhandler-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "a45b9fd3a97c60a36dac7d218f290d127f9e557e4d519ef6134d7c23b96e5991",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-backhandler-desktop-1.8.2-d121ab1a43805bd2c2bafb1d6cf15e71.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "1a4a6eb7b1e9ea7c58a2c755a583516a28d2bd6073a42e575fe856d0214b6328",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-desktop-1.8.2-af8dbbc1b94e37b40f6b4d533736f0.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-geometry-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "5aaf8b78bed6e56b74ee893172cce2e316813b61d8a22cddc0587a527c5caa27",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-geometry-desktop-1.8.2-4d6d5a2450aa7bacde7a9fa76151c7.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-graphics-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "3fc481656c6c9685cf593a9be822c5759b7008acc7395875caf6e2ee5a4e376c",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-graphics-desktop-1.8.2-1ed98e63e47695264c83b9b92ca20a6.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-text-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "79fcaf9737dca385e46bc6f09d078f2e6305524891fee539c31c66d3c18353e7",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-text-desktop-1.8.2-ebd2246485729a59dd442991c8368935.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-tooling-preview-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "7a8862ad911984ff751d0499c3223e6a0c71a821bcb75a99f66964eedaa67d78",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-tooling-preview-desktop-1.8.2-73677496a752bcd40d3273b24dbfbbc.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-unit-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "296d23deaa78b508cf95d14cf5bda58a4f3ad5b42d85fcc8becf6e12ffbd037e",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-unit-desktop-1.8.2-ebaa3db6cbf39ece594c5925893aff.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ui-util-desktop-1.8.2",
+      "version": "1.8.2",
+      "group": "org.jetbrains.compose.ui",
+      "hashes": [
+        {
+          "content": "e3b1c439b4ea80285be90eaed8e7056437f671cfafe4b18a3a9cb5387c80be4a",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ui-util-desktop-1.8.2-29b472df6ec25baec12f7979faef8a.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-base.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "9bd1bcf6f95507e704bbaa56dcc403c194dc03e6257bc1877ac6747edb676d8a",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-base.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-alderlake.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "b1821f30dee912037a9eec83652109ff78af4fdc6850aae7044b1100963a0df1",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-alderlake.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-cannonlake.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "cbd8cc4e7e4ac8d3d92f895618a46d7ed32de8bf8d994db6648d9b59705153fe",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-cannonlake.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-cascadelake.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "d097b8a3a20b5e5b8f15b41bf789e956a60f6cba1d1447b7b5045e7f388b62cf",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-cascadelake.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-cooperlake.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "733711ea40368fabd7c91f37a807f6b285667aabaf47613109b86bec518eeac3",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-cooperlake.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-haswell.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "8585f435103b100305870366524167437e13503271855546090912af9cf68839",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-haswell.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-icelake.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "825bcce31a3ade1dfe81aabdbde27eff59f59884f9b4a8a7d1c2b3f2bbf55f67",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-icelake.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-ivybridge.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "c89009f95046724307b001fce61a496b4963359338c2ded308bae71798b23f6e",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-ivybridge.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-piledriver.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "3cb9ea8812e541ed19b312aa5d8daab995837832afb830ce7408081d562951e4",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-piledriver.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-sandybridge.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "21279fa488c6b8cfe2d7fdc1afa72378a3f1a78dcf3e964f453183b36cc8ce60",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-sandybridge.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-sapphirerapids.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "0281adbbcc1eb59384a162c20cc2b546a3483ea7841487d850783056cd96adf4",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-sapphirerapids.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-skylakex.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "f783c4a266b9cd6bb1bf465d556843cfcc66dea21701a21ccae81382f1c3d6e2",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-skylakex.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-sse42.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "9fe02e183d1842b536c6c55fc2ddb741dd8b2965ecedbb65812935f28fa33546",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-sse42.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-x64.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "b0f52a8d8e921117106f20f36bcbc3477b5eb17eef251e15a63669499dbabf86",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-x64.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-cpu-zen4.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "1c6f071e9b40c7b0071b5c2c8ea49953daacfbc6a3c271270e0b3484a3f390d3",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-cpu-zen4.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-rpc.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "e33b773ebafc0db101270d84ce4e7bc1207b2b1fd8e5139e332f34ba0505efcd",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-rpc.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml-vulkan.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "b44b78788b01a02d8b80e1e28fbf0dd1327361a81d7ff4c0cc2f1f0982026af8",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml-vulkan.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ggml.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "39097c089982f450a8f375cb42e340ba1352d43e658508b34feba67059e522c2",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "ggml.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libomp.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "libomp.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-batched-bench-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "544277dfb103b51234958bd475f59be111c54fbfbff653f8bca2c8cd63e63710",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-batched-bench-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-bench-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "12f8c838e1659bf7e26af22b6462d407206e443e24eb4b43e55a9ef05fe20c0e",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-bench-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-cli-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "19a772ca5db4ad07f2586fd47ef6d984334e642f89c5801727fd661e4a4d61bb",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-cli-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-common.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "739f867359921d2cac88df6eeae600e1325f85a8d2e3ad173358dad8200cae09",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-common.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-completion-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "fd638f5318deecf1eadf596e2dcb9e409d2c5952047e539344a1a640bc337a43",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-completion-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-fit-params-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "6e7888c77eb68c6caf98cb58dbc00bdc1529de10c1d86becd6db736496636359",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-fit-params-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-perplexity-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "16d3a5f352080556ef829a6a4d7277d4e4423e3715fc20c9b4b1e28a734fd815",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-perplexity-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-quantize-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "de36495e9c72e58ae883a3de58f9bc562f74b11156c020dcec86ed9cea00952b",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-quantize-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-server-impl.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "aad5e72ee03a51ca88c2c5f0c9fc5db45de85e2bcedfbc145f808f5d6085a9d4",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-server-impl.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama-server.exe",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "4926ca1f892fed0455a5c27735eafdc1b4683ff2fcf796744671eb38001c28d7",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama-server.exe",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "llama.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "745fda6f506c77696eacb9f49a8a6c1eee1415ba083f971c07dc52d23605f4ba",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "llama.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mtmd.dll",
+      "version": "b12844",
+      "group": "ggml-org.llama.cpp",
+      "hashes": [
+        {
+          "content": "48f26d06a755dda98f8a71ea73e5b7eca193ce34d066a141b84db2ee074890c2",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT; bundled Vulkan loader and transitive components require review"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mtmd.dll",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "898ddbbf072e1e883074012e6abcbcc6b7a437c443e44b6e0e8adde12c462c2a",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-fabric-1.20.1",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "df05d08f6e1c05e4eabc74db7b5912efb3d6721e135dd3248f7c0db60297963a",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-fabric-1.20.1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-fabric-1.21.1",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "628b9d771b952c058e4a7011f89bf07cedc386815fedd70e77164da15b855e24",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-fabric-1.21.1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-fabric-26.1",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "d667475b71a98cc10a7e3cd93f349f506c35618c596a445f5e1185e33a0bd008",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-fabric-26.1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-fabric-26.2",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "0515487e95557feedaba21f36e5fb4f9e38b2cf66536126ae2000241d770048d",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-fabric-26.2.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-fabric-26.3",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "dbeb6e4fa29ada5798c6141d0ff786181186c9313b2e833c5d6e62e57e801ad9",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-fabric-26.3.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-neoforge-1.21.1",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "7ff58f7f5e0623422e6004ddeb594c2bf3bd216ac39b6dffe519aadfccdd39ce",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-neoforge-1.21.1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-neoforge-1.21.11",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "bcaa605209f8aacd7e7e73a2cf1027a6c59853bd2a7bb25e10640efcc4299016",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-neoforge-1.21.11.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-neoforge-26.1",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "7b4d578cdffe56d74d9a8251766ee57b90470e969b5cb4bcab42672ffebf776d",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-neoforge-26.1.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-neoforge-26.2",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "3e60884f4521bba1c1d9d847c2cdc4c3afc9a451a00a66413ee8449208b8724b",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-neoforge-26.2.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcts-runtime-neoforge-26.3",
+      "version": "1.3.0",
+      "group": "dev.mcts",
+      "hashes": [
+        {
+          "content": "fee68eb5c3f584e77f90e27eeb67907a9137bc1047cd13521dbeb412629afab5",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Publisher runtime; verify Loader/API interoperability licences"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "mcts-runtime-neoforge-26.3.jar",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Temurin OpenJDK jlink runtime",
+      "version": "17.0.21.1",
+      "group": "org.eclipse.adoptium",
+      "hashes": [
+        {
+          "content": "bb3e76b3f1c68da6ce696e9d93526782a9a6a0b6e1d8b25057edf0c16053563e",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH Classpath-exception-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "modules",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "LXGWWenKai-Regular",
+      "version": "see font metadata",
+      "group": "bundled-fonts",
+      "hashes": [
+        {
+          "content": "b923e8b3be6eac59f499c28e1a602b573a74a052452df2b8430d8cfe1b2dfeb5",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "LXGWWenKai-Regular.ttf",
+          "name": "axplus:installed-file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Monocraft",
+      "version": "see font metadata",
+      "group": "bundled-fonts",
+      "hashes": [
+        {
+          "content": "1aa32a3712c869c11462d8bcddc1a0848adc061821874fdb79f15693e8aecdb1",
+          "alg": "SHA-256"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "Monocraft.ttf",
+          "name": "axplus:installed-file"
+        }
+      ]
+    }
+  ]
+}

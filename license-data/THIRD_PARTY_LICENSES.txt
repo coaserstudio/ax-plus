@@ -1,0 +1,92 @@
+Ax Plus Public 1.0.0 – Third-party inventory
+See COPYRIGHT_AUDIT_REPORT.md for outstanding checks.
+
+org.jetbrains.compose.animation / animation-core-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.animation / animation-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.annotation / annotation-jvm-1.9.1 / 1.9.1 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains / annotations-23.0.0 / 23.0.0 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx / atomicfu-jvm-0.23.2 / 0.23.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.collection / collection-jvm-1.5.0 / 1.5.0 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.arch.core / core-common-2.2.0 / 2.2.0 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+ax.plus / desktop-1.0.0 / Public 1.0.0 / Publisher source and rights review required
+org.jetbrains.compose.desktop / desktop-jvm-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.foundation / foundation-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.foundation / foundation-layout-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.openjfx / javafx-base-21.0.5 / 21.0.5 / GPL-2.0-only WITH Classpath-exception-2.0
+org.openjfx / javafx-base-21.0.5-win / 21.0.5 / GPL-2.0-only WITH Classpath-exception-2.0
+org.openjfx / javafx-graphics-21.0.5 / 21.0.5 / GPL-2.0-only WITH Classpath-exception-2.0
+org.openjfx / javafx-graphics-21.0.5-win / 21.0.5 / GPL-2.0-only WITH Classpath-exception-2.0
+org.openjfx / javafx-media-21.0.5-win / 21.0.5 / GPL-2.0-only WITH Classpath-exception-2.0
+net.java.dev.jna / jna-5.14.0 / 5.14.0 / LGPL-2.1-or-later https://www.gnu.org/licenses/old-licenses/lgpl-2.1, Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+net.java.dev.jna / jna-platform-5.14.0 / 5.14.0 / LGPL-2.1-or-later https://www.gnu.org/licenses/old-licenses/lgpl-2.1, Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.json / json-20260814 / 20260814 / Public Domain https://github.com/stleary/JSON-java/blob/master/LICENSE
+org.jetbrains.kotlin / kotlin-stdlib-2.1.21 / 2.1.21 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin / kotlin-stdlib-jdk7-2.1.21 / 2.1.21 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin / kotlin-stdlib-jdk8-2.1.21 / 2.1.21 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx / kotlinx-coroutines-core-jvm-1.10.2 / 1.10.2 / Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx / kotlinx-coroutines-swing-1.10.2 / 1.10.2 / Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx / kotlinx-datetime-jvm-0.6.0 / 0.6.0 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.lifecycle / lifecycle-common-jvm-2.8.5 / 2.8.5 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.androidx.lifecycle / lifecycle-runtime-compose-desktop-2.8.4 / 2.8.4 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.lifecycle / lifecycle-runtime-desktop-2.8.5 / 2.8.5 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.lifecycle / lifecycle-viewmodel-desktop-2.8.5 / 2.8.5 / The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.material / material-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.material / material-ripple-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.material3 / material3-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.runtime / runtime-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.runtime / runtime-saveable-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.skiko / skiko-awt-0.9.4.2 / 0.9.4.2 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.skiko / skiko-awt-runtime-windows-x64-0.9.4.2 / 0.9.4.2 / The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-backhandler-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-geometry-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-graphics-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-text-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-tooling-preview-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-unit-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.compose.ui / ui-util-desktop-1.8.2 / 1.8.2 / The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+ggml-org.llama.cpp / ggml-base.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-alderlake.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-cannonlake.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-cascadelake.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-cooperlake.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-haswell.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-icelake.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-ivybridge.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-piledriver.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-sandybridge.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-sapphirerapids.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-skylakex.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-sse42.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-x64.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-cpu-zen4.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-rpc.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml-vulkan.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / ggml.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / libomp.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-batched-bench-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-bench-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-cli-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-common.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-completion-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-fit-params-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-perplexity-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-quantize-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-server-impl.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama-server.exe / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / llama.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+ggml-org.llama.cpp / mtmd.dll / b12844 / MIT; bundled Vulkan loader and transitive components require review
+dev.mcts / mcts-runtime / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-fabric-1.20.1 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-fabric-1.21.1 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-fabric-26.1 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-fabric-26.2 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-fabric-26.3 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-neoforge-1.21.1 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-neoforge-1.21.11 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-neoforge-26.1 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-neoforge-26.2 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+dev.mcts / mcts-runtime-neoforge-26.3 / 1.3.0 / Publisher runtime; verify Loader/API interoperability licences
+org.eclipse.adoptium / Temurin OpenJDK jlink runtime / 17.0.21.1 / GPL-2.0-only WITH Classpath-exception-2.0
+bundled-fonts / LXGWWenKai-Regular / see font metadata / OFL-1.1
+bundled-fonts / Monocraft / see font metadata / OFL-1.1
