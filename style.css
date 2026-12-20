@@ -1,0 +1,12 @@
+*,*::before,*::after {box-sizing:border-box}
+:root {color-scheme:light dark; font-family:system-ui,sans-serif; line-height:1.65}
+body {margin:0}
+header,main,footer {width:min(calc(100% - 2.5rem),72ch); margin-inline:auto}
+header {display:flex; flex-wrap:wrap; gap:1rem; align-items:center; justify-content:space-between; padding-block:1.5rem; border-bottom:1px solid currentColor}
+nav {display:flex; gap:.9rem; flex-wrap:wrap}
+main {padding-block:2.4rem}
+footer {padding-block:1rem 2rem}
+h1,h2 {line-height:1.2}
+.lead {font-size:1.2rem}
+.notice {padding-inline-start:1rem; border-inline-start:3px solid #598489}
+a:focus-visible {outline-offset:.25rem; outline:2px solid currentColor}
